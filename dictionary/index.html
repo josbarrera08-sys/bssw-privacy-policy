@@ -141,10 +141,10 @@
     <div class="meta">Last updated: November 28, 2026 · Developer: Joseph C. Barrera, RSW · Contact: <a href="mailto:josbarrera08@gmail.com">josbarrera08@gmail.com</a></div>
   </header>
 
-  <p>Social Work Dictionary PH is the app edition of the <em>Dictionary of Social Work in the Philippines</em>, for BS Social Work students, licensure reviewees and practitioners. This page explains what information the app collects, why, and what choices you have, including how to delete your account and data. The whole dictionary is stored inside the app, so searching, browsing, studying and saving terms all work offline. The app reaches the internet only for the optional features described below.</p>
+  <p>Social Work Dictionary PH is the app edition of the <em>Dictionary of Social Work in the Philippines</em>, for BS Social Work students, licensure reviewees and practitioners. This page explains what information the app collects, why, and what choices you have, including how to delete your account and data. The whole dictionary is stored inside the app, so searching, browsing, studying and saving terms all work offline. You need an account to use the app: sign in once with Google or with an email and password, and after that the dictionary works offline too.</p>
 
   <h2>Information stored only on your device</h2>
-  <p>These never leave your phone unless you sign in to sync them, and the developer cannot see them:</p>
+  <p>These stay on your phone, and the developer cannot see them:</p>
   <ul>
     <li>Favorites, recently viewed terms and the notes you write on terms</li>
     <li>Flashcard and quiz activity</li>
@@ -153,18 +153,18 @@
   <p>You can clear your history from <strong>Saved → History → Clear history</strong>, delete a note by emptying it, and remove a favorite by tapping its star. Uninstalling the app removes all of this data.</p>
   <p>The Term of the Day reminder is scheduled on your phone. It does not send anything to the developer.</p>
 
-  <h2>Information collected if you use optional online features</h2>
+  <h2>Information collected</h2>
   <div class="table-wrap">
   <table>
     <tr><th>Feature</th><th>What's collected</th><th>Why</th></tr>
     <tr>
-      <td>Google Sign-In (optional)</td>
-      <td>Your name, email address and profile photo, as provided by Google</td>
-      <td>To identify your account so your saved items can sync</td>
+      <td>Your account (required)</td>
+      <td>If you continue with Google: your name, email address and profile photo, as provided by Google. If you use email: your email address, a password (stored only in encrypted form by Firebase Authentication; the developer can never see it) and the name you enter. Firebase also records when the account was created and last used.</td>
+      <td>To let only signed-in people use the app, and to let you sign out, reset your password or delete your account</td>
     </tr>
     <tr>
-      <td>Sync (signed-in users only)</td>
-      <td>Your favorites, notes and recently viewed terms, stored with your account</td>
+      <td>Sync (planned; signed-in users)</td>
+      <td>When sync is added in a later version: your favorites, notes and recently viewed terms, stored with your account</td>
       <td>So your saved items follow you to a new or second phone</td>
     </tr>
     <tr>
@@ -196,13 +196,14 @@
   </div>
 
   <div class="card">
-    <div class="card-title">You're always in control</div>
-    <p style="margin:0">Signing in is optional. You only need it to sync your saved items between phones. Every dictionary feature works without an account and without an internet connection. If you never sign in, your favorites, notes and history stay on your phone only.</p>
+    <div class="card-title">One account for JOSBAR apps</div>
+    <p style="margin:0">Social Work Dictionary PH and BSSW Reviewer use the same sign-in system, run on the same Google Firebase project. If you already signed in to BSSW Reviewer with Google, the same Google account works here. Your dictionary favorites, notes and history are not shared with BSSW Reviewer and stay on your phone.</p>
   </div>
 
   <h2>How your information is used</h2>
   <ul>
-    <li><strong>Synced favorites, notes and history</strong> are stored privately in Google Firebase (Cloud Firestore), linked to your account. Only you can see them in the app. The developer does not read them, share them or use them for any other purpose.</li>
+    <li><strong>Your account details</strong> are kept by Firebase Authentication. The developer can see the list of accounts (name, email, sign-in method and dates) to manage the service, but never your password. They are not shown to other users or sold.</li>
+    <li><strong>Synced favorites, notes and history</strong> (once sync is available) are stored privately in Google Firebase (Cloud Firestore), linked to your account. Only you can see them in the app. The developer does not read them, share them or use them for any other purpose.</li>
     <li><strong>Suggestions and error reports</strong> are stored privately in Firebase and can be read only by the developer. Accepted suggestions may be added to the dictionary. Your name is never published with them.</li>
     <li><strong>Ad data</strong> is collected and processed by Google AdMob under its own privacy policy. Where required, the app asks for your consent to personalized ads before showing any.</li>
     <li><strong>Tips</strong> are one-time purchases billed by Google Play under Google's own privacy policy. They do not unlock any features, and the developer does not receive your payment details.</li>
@@ -219,13 +220,16 @@
 
   <h2 id="delete-account">Delete your account and data</h2>
   <div class="card">
-    <div class="card-title">How to request deletion</div>
-    <p style="margin:0 0 10px">To delete your Social Work Dictionary PH account and the data stored with it, email <a href="mailto:josbarrera08@gmail.com?subject=Delete%20my%20Social%20Work%20Dictionary%20PH%20account">josbarrera08@gmail.com</a> from the Google account email you used to sign in, with the subject line "Delete my Social Work Dictionary PH account."</p>
+    <div class="card-title">Delete in the app</div>
+    <p style="margin:0 0 10px">Open the app, tap the gear icon on Home, then <strong>Delete account</strong> under your name. Email accounts confirm with their password; Google accounts confirm in Google's account picker. The account is deleted right away.</p>
+    <div class="card-title">Or request deletion by email</div>
+    <p style="margin:0 0 10px">If you can't open the app, email <a href="mailto:josbarrera08@gmail.com?subject=Delete%20my%20Social%20Work%20Dictionary%20PH%20account">josbarrera08@gmail.com</a> from the Google account email you used to sign in, with the subject line "Delete my Social Work Dictionary PH account."</p>
     <p style="margin:0">Requests are processed within <strong>7 days</strong>. You'll receive a confirmation email once it's done.</p>
   </div>
-  <p><strong>What gets deleted:</strong> your synced favorites, notes and history, any suggestions or error reports linked to your account, and your sign-in association with the app's backend.</p>
-  <p><strong>What is not affected:</strong> data that lives only on your phone. Clear it from within the app as described above, or uninstall the app. Deleting your dictionary account does not affect your Google account or any other app, including BSSW Reviewer.</p>
-  <p>Otherwise, synced data and feedback stored in Firebase are kept until you request deletion.</p>
+  <p><strong>What gets deleted:</strong> your account (name, email, profile photo, sign-in method and password), any synced favorites, notes and history, and any suggestions or error reports linked to your account.</p>
+  <p><strong>Important:</strong> because Social Work Dictionary PH and BSSW Reviewer share one sign-in system, deleting your account also removes your sign-in for BSSW Reviewer. Data that BSSW Reviewer keeps is handled under the <a href="../">BSSW Reviewer privacy policy</a>.</p>
+  <p><strong>What is not affected:</strong> data that lives only on your phone; clear it from within the app as described above, or uninstall the app. Your Google account itself is not affected.</p>
+  <p>Otherwise, your account, synced data and feedback stored in Firebase are kept until you delete your account.</p>
 
   <h2>Children's privacy</h2>
   <p>Social Work Dictionary PH is intended for college-level Social Work students, licensure reviewees and practitioners, and is not directed at children under 13. The app does not knowingly collect personal information from children under 13.</p>
